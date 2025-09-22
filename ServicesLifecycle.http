@@ -1,0 +1,38 @@
+@ServicesLifecycle_HostAddress = http://localhost:5115
+@ServicesLifecycle_HostAddressHttps = https://localhost:7130
+
+### Welcome message
+GET {{ServicesLifecycle_HostAddress}}/
+Accept: application/json
+
+###
+
+### Test Service Lifetimes - Call this multiple times to see the difference
+GET {{ServicesLifecycle_HostAddress}}/services
+Accept: application/json
+
+###
+
+### Test Direct Service Injection
+GET {{ServicesLifecycle_HostAddress}}/services-direct
+Accept: application/json
+
+###
+
+### Test Service IDs Only - Easy to compare across requests
+GET {{ServicesLifecycle_HostAddress}}/services-ids
+Accept: application/json
+
+###
+
+### Original Weather Forecast endpoint
+GET {{ServicesLifecycle_HostAddress}}/weatherforecast
+Accept: application/json
+
+###
+
+### Test with HTTPS
+GET {{ServicesLifecycle_HostAddressHttps}}/services
+Accept: application/json
+
+###
